@@ -2,55 +2,168 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Trajan Pro font - if you have the font files, add @font-face here */
-/* For now, using system-installed Trajan Pro with Cinzel as fallback */
+@layer base {
+  :root {
+    /* Sanctum Brand Colors */
+    --sanctum-navy: #06080A;
+    --midnight-navy: #050608;
+    --antique-gold: #C9A24A;
+    --parchment: #E8E1D6;
+    --ink: #0F172A;
+    --mist: #CBD5E1;
 
-:root {
-  /* Sanctum Brand Colors */
-  --sanctum-navy: #0B1F2A;
-  --midnight-navy: #08161F;
-  --antique-gold: #C9A24A;
-  --parchment: #E8E1D6;
-  --ink: #0F172A;
-  --mist: #CBD5E1;
+    /* shadcn/ui color variables - Dark theme */
+    --background: 222.2 47.4% 4%;
+    --foreground: 210 40% 98%;
+    --card: 222.2 47.4% 5%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222.2 47.4% 5%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 4%;
+    --secondary: 217.2 32.6% 8%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 8%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 217.2 32.6% 8%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217.2 32.6% 10%;
+    --input: 217.2 32.6% 8%;
+    --ring: 212.7 26.8% 83.9%;
+    --radius: 0.5rem;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+  }
 
-  /* shadcn/ui color variables - Dark theme */
-  --background: 222.2 47.4% 11.2%;
-  --foreground: 210 40% 98%;
-  --card: 222.2 47.4% 11.2%;
-  --card-foreground: 210 40% 98%;
-  --primary: 210 40% 98%;
-  --primary-foreground: 222.2 47.4% 11.2%;
-  --secondary: 217.2 32.6% 17.5%;
-  --secondary-foreground: 210 40% 98%;
-  --muted: 217.2 32.6% 17.5%;
-  --muted-foreground: 215 20.2% 65.1%;
-  --accent: 217.2 32.6% 17.5%;
-  --accent-foreground: 210 40% 98%;
-  --destructive: 0 62.8% 30.6%;
-  --destructive-foreground: 210 40% 98%;
-  --border: 217.2 32.6% 17.5%;
-  --input: 217.2 32.6% 17.5%;
-  --ring: 212.7 26.8% 83.9%;
-  --radius: 0.5rem;
+  .dark {
+    --background: 222.2 47.4% 4%;
+    --foreground: 210 40% 98%;
+    --card: 222.2 47.4% 5%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222.2 47.4% 5%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 4%;
+    --secondary: 217.2 32.6% 8%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 8%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 217.2 32.6% 8%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217.2 32.6% 10%;
+    --input: 217.2 32.6% 8%;
+    --ring: 212.7 26.8% 83.9%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+  }
 }
 
 @layer base {
   * {
     @apply border-border;
   }
+  html {
+    font-size: 16px; /* Base font size: 1rem = 16px */
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+  }
   body {
     @apply bg-background text-foreground;
+    color: white;
     font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 1rem; /* 16px base */
+    font-weight: 300; /* Light weight for thinner appearance */
+  }
+  
+  /* Headings - Thin appearance */
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "trajan-pro", "Trajan Pro", "Cinzel", "Times New Roman", serif !important;
+    font-weight: 100 !important;
+    letter-spacing: 0 !important;
+    opacity: 0.85;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    filter: brightness(1.1);
+  }
+  
+  /* Title case for h1 and h2 */
+  h1, h2 {
+    text-transform: capitalize;
   }
 }
 
-/* Headings - All caps with regular weight */
+/* Global heading styles - ensure font-weight 100 applies everywhere */
 h1, h2, h3, h4, h5, h6 {
-  font-family: "trajan-pro", "Trajan Pro", "Cinzel", "Times New Roman", serif !important;
-  text-transform: uppercase !important;
-  font-weight: 400 !important;
-  letter-spacing: 0.02em;
+  font-weight: 100 !important;
+}
+
+/* Swipe button effect for outline buttons */
+[data-variant="outline"] {
+  position: relative;
+  overflow: hidden;
+  user-select: none;
+  cursor: grab;
+}
+
+[data-variant="outline"]:active {
+  cursor: grabbing;
+}
+
+[data-variant="outline"]::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: calc(var(--swipe-progress, 0) * 1%);
+  height: 100%;
+  background: linear-gradient(90deg, #C9A24A, #B8943A);
+  transition: width 0.1s ease-out;
+  z-index: -1;
+  box-shadow: inset 0 0 20px rgba(201, 162, 74, 0.3);
+}
+
+[data-variant="outline"]::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: calc(var(--swipe-progress, 0) * 1%);
+  transform: translate(-50%, -50%);
+  width: 4px;
+  height: 60%;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 2px;
+  opacity: calc(var(--swipe-progress, 0) / 100);
+  transition: opacity 0.1s ease-out, left 0.1s ease-out;
+  z-index: 1;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+  pointer-events: none;
+}
+
+[data-variant="outline"]:hover {
+  border-color: #C9A24A;
+  box-shadow: 0 0 10px rgba(201, 162, 74, 0.3);
+}
+
+[data-variant="outline"] span,
+[data-variant="outline"] {
+  position: relative;
+  z-index: 2;
+  transition: color 0.2s ease;
+}
+
+[data-variant="outline"][style*="--swipe-progress"] {
+  color: rgba(0, 0, 0, calc(var(--swipe-progress, 0) / 100 * 0.8));
 }
 
 /* Print Styles */
@@ -77,4 +190,31 @@ h1, h2, h3, h4, h5, h6 {
   @page {
     margin: 1in;
   }
+}
+
+/* Accordion animations */
+@keyframes accordion-down {
+  from {
+    height: 0;
+  }
+  to {
+    height: var(--radix-accordion-content-height);
+  }
+}
+
+@keyframes accordion-up {
+  from {
+    height: var(--radix-accordion-content-height);
+  }
+  to {
+    height: 0;
+  }
+}
+
+.animate-accordion-down {
+  animation: accordion-down 0.2s ease-out;
+}
+
+.animate-accordion-up {
+  animation: accordion-up 0.2s ease-out;
 }
