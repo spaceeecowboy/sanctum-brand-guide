@@ -56,7 +56,7 @@ export function Navigation() {
         >
           <Link
             href="/"
-            className="text-lg md:text-xl font-light tracking-wider transition-opacity hover:opacity-80 whitespace-nowrap"
+            className="text-lg md:text-xl font-light tracking-wider transition-all duration-200 hover:opacity-70 whitespace-nowrap"
             style={{ fontFamily: '"Trajan Pro", "Cinzel", "Times New Roman", serif' }}
           >
             SANCTUM
@@ -66,30 +66,30 @@ export function Navigation() {
           <div className="absolute left-1/2 -translate-x-1/2 hidden md:flex items-center gap-2 md:gap-4 lg:gap-6">
             <Link
               href="/litigation"
-              className={`text-xs md:text-sm transition-colors whitespace-nowrap ${
+              className={`text-xs md:text-sm transition-all duration-200 whitespace-nowrap ${
                 pathname === "/litigation"
                   ? "text-foreground"
-                  : "text-muted-foreground hover:text-foreground"
+                  : "text-muted-foreground hover:text-foreground hover:opacity-90"
               }`}
             >
               Litigation
             </Link>
             <Link
               href="/white-collar"
-              className={`text-xs md:text-sm transition-colors whitespace-nowrap ${
+              className={`text-xs md:text-sm transition-all duration-200 whitespace-nowrap ${
                 pathname === "/white-collar"
                   ? "text-foreground"
-                  : "text-muted-foreground hover:text-foreground"
+                  : "text-muted-foreground hover:text-foreground hover:opacity-90"
               }`}
             >
               White Collar
             </Link>
             <Link
               href="/m-and-a"
-              className={`text-xs md:text-sm transition-colors whitespace-nowrap ${
+              className={`text-xs md:text-sm transition-all duration-200 whitespace-nowrap ${
                 pathname === "/m-and-a"
                   ? "text-foreground"
-                  : "text-muted-foreground hover:text-foreground"
+                  : "text-muted-foreground hover:text-foreground hover:opacity-90"
               }`}
             >
               M&A
@@ -104,7 +104,7 @@ export function Navigation() {
           {/* Mobile Hamburger Button */}
           <button
             onClick={toggleMobileMenu}
-            className="md:hidden flex flex-col justify-center items-center w-8 h-8 gap-1.5 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background focus:ring-foreground rounded"
+            className="md:hidden flex flex-col justify-center items-center w-8 h-8 gap-1.5 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background focus:ring-foreground rounded transition-opacity duration-200 hover:opacity-70"
             aria-label="Toggle mobile menu"
             aria-expanded={isMobileMenuOpen}
           >
@@ -156,10 +156,10 @@ export function Navigation() {
             <Link
               href="/litigation"
               onClick={() => setIsMobileMenuOpen(false)}
-              className={`block text-base py-2 transition-colors ${
+              className={`block text-base py-2 transition-all duration-200 ${
                 pathname === "/litigation"
                   ? "text-foreground"
-                  : "text-muted-foreground hover:text-foreground"
+                  : "text-muted-foreground hover:text-foreground hover:opacity-90"
               }`}
             >
               Litigation
@@ -167,10 +167,10 @@ export function Navigation() {
             <Link
               href="/white-collar"
               onClick={() => setIsMobileMenuOpen(false)}
-              className={`block text-base py-2 transition-colors ${
+              className={`block text-base py-2 transition-all duration-200 ${
                 pathname === "/white-collar"
                   ? "text-foreground"
-                  : "text-muted-foreground hover:text-foreground"
+                  : "text-muted-foreground hover:text-foreground hover:opacity-90"
               }`}
             >
               White Collar
@@ -178,10 +178,10 @@ export function Navigation() {
             <Link
               href="/m-and-a"
               onClick={() => setIsMobileMenuOpen(false)}
-              className={`block text-base py-2 transition-colors ${
+              className={`block text-base py-2 transition-all duration-200 ${
                 pathname === "/m-and-a"
                   ? "text-foreground"
-                  : "text-muted-foreground hover:text-foreground"
+                  : "text-muted-foreground hover:text-foreground hover:opacity-90"
               }`}
             >
               M&A

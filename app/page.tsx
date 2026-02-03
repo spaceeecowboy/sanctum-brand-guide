@@ -23,13 +23,12 @@ export default function HomePage() {
         
         {/* Hero Media Container */}
         <div className="mx-auto mt-16 max-w-6xl">
-          <div className="relative aspect-video w-full overflow-hidden rounded-lg">
+          <div className="relative aspect-video w-full overflow-hidden rounded-lg transition-transform duration-300 hover:scale-[1.01]">
             <Image
               src="/sphere.png"
               alt="Sanctum Sphere"
               fill
-              className="object-contain"
-              style={{ mixBlendMode: 'screen' }}
+              className="object-contain transition-opacity duration-300 hover:opacity-95"
               priority
             />
           </div>
@@ -47,42 +46,42 @@ export default function HomePage() {
           
           <div className="grid gap-8 md:grid-cols-3">
             <a href="/litigation" className="group">
-              <div className="space-y-4 border-b border-border pb-8 transition-colors group-hover:border-[#C9A24A]/30">
-                <h3 className="text-2xl font-light tracking-tight">
+              <div className="space-y-4 border-b border-border pb-8 transition-all duration-200 group-hover:border-[#C9A24A]/30 group-hover:opacity-95">
+                <h3 className="text-2xl font-light tracking-tight transition-colors duration-200 group-hover:text-[#C9A24A]/90">
                   Bet-the-Company Litigation
                 </h3>
                 <p className="text-base leading-relaxed text-muted-foreground">
                   When the case defines the company. Strategic distance under pressure, arguments that hold when challenged.
                 </p>
-                <p className="text-sm text-[#C9A24A] group-hover:underline">
+                <p className="text-sm text-[#C9A24A] transition-all duration-200 group-hover:underline group-hover:opacity-90">
                   Learn more →
                 </p>
               </div>
             </a>
 
             <a href="/white-collar" className="group">
-              <div className="space-y-4 border-b border-border pb-8 transition-colors group-hover:border-[#C9A24A]/30">
-                <h3 className="text-2xl font-light tracking-tight">
+              <div className="space-y-4 border-b border-border pb-8 transition-all duration-200 group-hover:border-[#C9A24A]/30 group-hover:opacity-95">
+                <h3 className="text-2xl font-light tracking-tight transition-colors duration-200 group-hover:text-[#C9A24A]/90">
                   White-Collar Defense
                 </h3>
                 <p className="text-base leading-relaxed text-muted-foreground">
                   When reputation and freedom are at stake. Precision, not volume, defines the defense.
                 </p>
-                <p className="text-sm text-[#C9A24A] group-hover:underline">
+                <p className="text-sm text-[#C9A24A] transition-all duration-200 group-hover:underline group-hover:opacity-90">
                   Learn more →
                 </p>
               </div>
             </a>
 
             <a href="/m-and-a" className="group">
-              <div className="space-y-4 border-b border-border pb-8 transition-colors group-hover:border-[#C9A24A]/30">
-                <h3 className="text-2xl font-light tracking-tight">
+              <div className="space-y-4 border-b border-border pb-8 transition-all duration-200 group-hover:border-[#C9A24A]/30 group-hover:opacity-95">
+                <h3 className="text-2xl font-light tracking-tight transition-colors duration-200 group-hover:text-[#C9A24A]/90">
                   M&A Transactions
                 </h3>
                 <p className="text-base leading-relaxed text-muted-foreground">
                   When the deal shapes the future. Insight, not information, drives decisions.
                 </p>
-                <p className="text-sm text-[#C9A24A] group-hover:underline">
+                <p className="text-sm text-[#C9A24A] transition-all duration-200 group-hover:underline group-hover:opacity-90">
                   Learn more →
                 </p>
               </div>

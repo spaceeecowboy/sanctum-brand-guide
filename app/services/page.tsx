@@ -30,13 +30,12 @@ export default function ServicesPage() {
         
         {/* Hero Media Container */}
         <div className="mx-auto mt-16 max-w-6xl">
-          <div className="relative aspect-video w-full overflow-hidden rounded-lg">
+          <div className="relative aspect-video w-full overflow-hidden rounded-lg transition-transform duration-300 hover:scale-[1.01]">
             <Image
               src="/sphere.png"
               alt="Sanctum Sphere"
               fill
-              className="object-contain"
-              style={{ mixBlendMode: 'screen' }}
+              className="object-contain transition-opacity duration-300 hover:opacity-95"
               priority
             />
           </div>
@@ -122,7 +121,7 @@ export default function ServicesPage() {
               icon: "📋",
             },
           ].map((service, index) => (
-            <Card key={index} className="transition-all hover:border-[#C9A24A]/30">
+            <Card key={index} className="transition-all duration-200 hover:border-[#C9A24A]/30">
               <CardHeader>
                 <div className="mb-4 flex items-center gap-4">
                   <div className="text-4xl">{service.icon}</div>
@@ -251,19 +250,19 @@ export default function ServicesPage() {
             <div>
               <h3 className="mb-4 text-sm font-light tracking-wider">Services</h3>
               <ul className="space-y-2 text-sm text-muted-foreground">
-                <li><a href="#" className="hover:text-foreground transition-colors">Corporate Law</a></li>
-                <li><a href="#" className="hover:text-foreground transition-colors">Litigation</a></li>
-                <li><a href="#" className="hover:text-foreground transition-colors">Compliance</a></li>
-                <li><a href="#" className="hover:text-foreground transition-colors">Consulting</a></li>
+                <li><a href="#" className="hover:text-foreground transition-all duration-200 hover:opacity-90">Corporate Law</a></li>
+                <li><a href="#" className="hover:text-foreground transition-all duration-200 hover:opacity-90">Litigation</a></li>
+                <li><a href="#" className="hover:text-foreground transition-all duration-200 hover:opacity-90">Compliance</a></li>
+                <li><a href="#" className="hover:text-foreground transition-all duration-200 hover:opacity-90">Consulting</a></li>
               </ul>
             </div>
             <div>
               <h3 className="mb-4 text-sm font-light tracking-wider">Company</h3>
               <ul className="space-y-2 text-sm text-muted-foreground">
-                <li><a href="/" className="hover:text-foreground transition-colors">Home</a></li>
-                <li><a href="/about" className="hover:text-foreground transition-colors">About</a></li>
-                <li><a href="#" className="hover:text-foreground transition-colors">Careers</a></li>
-                <li><a href="#" className="hover:text-foreground transition-colors">Contact</a></li>
+                <li><a href="/" className="hover:text-foreground transition-all duration-200 hover:opacity-90">Home</a></li>
+                <li><a href="/about" className="hover:text-foreground transition-all duration-200 hover:opacity-90">About</a></li>
+                <li><a href="#" className="hover:text-foreground transition-all duration-200 hover:opacity-90">Careers</a></li>
+                <li><a href="#" className="hover:text-foreground transition-all duration-200 hover:opacity-90">Contact</a></li>
               </ul>
             </div>
             <div>
@@ -273,7 +272,7 @@ export default function ServicesPage() {
                 <li>Suite 100</li>
                 <li>New York, NY 10001</li>
                 <li className="mt-4">
-                  <a href="mailto:contact@sanctum.com" className="hover:text-foreground transition-colors">
+                  <a href="mailto:contact@sanctum.com" className="hover:text-foreground transition-all duration-200 hover:opacity-90">
                     contact@sanctum.com
                   </a>
                 </li>

@@ -31,13 +31,12 @@ export default function MAndAPage() {
         
         {/* Hero Media Container */}
         <div className="mx-auto mt-16 max-w-6xl">
-          <div className="relative aspect-video w-full overflow-hidden rounded-lg">
+          <div className="relative aspect-video w-full overflow-hidden rounded-lg transition-transform duration-300 hover:scale-[1.01]">
             <Image
               src="/sphere.png"
               alt="Sanctum Sphere"
               fill
-              className="object-contain"
-              style={{ mixBlendMode: 'screen' }}
+              className="object-contain transition-opacity duration-300 hover:opacity-95"
               priority
             />
           </div>
@@ -54,49 +53,46 @@ export default function MAndAPage() {
           </div>
           
           <div className="grid gap-8 md:grid-cols-3">
-            <div className="text-center">
-              <div className="mb-4 mx-auto w-64 aspect-square relative">
+            <div className="text-center transition-opacity duration-200 hover:opacity-90">
+              <div className="mb-4 mx-auto w-64 aspect-square relative transition-transform duration-300 hover:scale-[1.02]">
                 <Image
                   src="/litigation/01.png"
                   alt="Request Access"
                   fill
-                  className="object-contain"
-                  style={{ mixBlendMode: 'screen' }}
+                  className="object-contain transition-opacity duration-300 hover:opacity-95"
                 />
               </div>
-              <h3 className="mb-3 text-xl font-light">Request Access</h3>
+              <h3 className="mb-3 text-xl font-light transition-colors duration-200 hover:text-[#C9A24A]/80">Request Access</h3>
               <p className="text-muted-foreground">
                 Submit your request for invitation to Sanctum's exclusive network.
               </p>
             </div>
 
-            <div className="text-center">
-              <div className="mb-4 mx-auto w-64 aspect-square relative">
+            <div className="text-center transition-opacity duration-200 hover:opacity-90">
+              <div className="mb-4 mx-auto w-64 aspect-square relative transition-transform duration-300 hover:scale-[1.02]">
                 <Image
                   src="/litigation/02.png"
                   alt="Verification"
                   fill
-                  className="object-contain"
-                  style={{ mixBlendMode: 'screen' }}
+                  className="object-contain transition-opacity duration-300 hover:opacity-95"
                 />
               </div>
-              <h3 className="mb-3 text-xl font-light">Verification</h3>
+              <h3 className="mb-3 text-xl font-light transition-colors duration-200 hover:text-[#C9A24A]/80">Verification</h3>
               <p className="text-muted-foreground">
                 We verify your standing and the importance of the transaction you're handling.
               </p>
             </div>
 
-            <div className="text-center">
-              <div className="mb-4 mx-auto w-64 aspect-square relative">
+            <div className="text-center transition-opacity duration-200 hover:opacity-90">
+              <div className="mb-4 mx-auto w-64 aspect-square relative transition-transform duration-300 hover:scale-[1.02]">
                 <Image
                   src="/litigation/03.png"
                   alt="Access Granted"
                   fill
-                  className="object-contain"
-                  style={{ mixBlendMode: 'screen' }}
+                  className="object-contain transition-opacity duration-300 hover:opacity-95"
                 />
               </div>
-              <h3 className="mb-3 text-xl font-light">Access Granted</h3>
+              <h3 className="mb-3 text-xl font-light transition-colors duration-200 hover:text-[#C9A24A]/80">Access Granted</h3>
               <p className="text-muted-foreground">
                 Join an exclusive circle handling the most important transactions, where privacy and discretion are absolute.
               </p>
@@ -117,7 +113,7 @@ export default function MAndAPage() {
           <div className="relative">
             {/* Card 1: Text left, Image right */}
             <div className="sticky top-0 z-10 mb-8">
-              <Card className="overflow-hidden">
+              <Card className="overflow-hidden py-0">
                 <div className="grid md:grid-cols-2 gap-6 items-center">
                   <div className="p-8 md:p-12">
                     <h3 className="mb-3 text-xl font-light">Absolute Confidence</h3>
@@ -125,14 +121,15 @@ export default function MAndAPage() {
                       Absolute confidence in reputation-defining moments. You work with complete assurance that your most sensitive deals remain protected by the highest standards of privacy and discretion.
                     </p>
                   </div>
-                  <div className="relative aspect-square w-full">
-                    <Image
-                      src="/sphere.png"
-                      alt="Absolute Confidence"
-                      fill
-                      className="object-contain"
-                      style={{ mixBlendMode: 'screen' }}
-                    />
+                  <div className="p-8 md:p-12">
+                    <div className="relative aspect-square w-full transition-transform duration-300 hover:scale-[1.02]">
+                      <Image
+                        src="/m%26a/02.png"
+                        alt="Absolute Confidence"
+                        fill
+                        className="object-cover transition-opacity duration-300 hover:opacity-95"
+                      />
+                    </div>
                   </div>
                 </div>
               </Card>
@@ -140,16 +137,17 @@ export default function MAndAPage() {
 
             {/* Card 2: Image left, Text right */}
             <div className="sticky top-0 z-20 mb-8">
-              <Card className="overflow-hidden">
+              <Card className="overflow-hidden py-0">
                 <div className="grid md:grid-cols-2 gap-6 items-center">
-                  <div className="relative aspect-square w-full order-2 md:order-1">
-                    <Image
-                      src="/sphere.png"
-                      alt="Privacy Protection"
-                      fill
-                      className="object-contain"
-                      style={{ mixBlendMode: 'screen' }}
-                    />
+                  <div className="p-8 md:p-12 order-2 md:order-1">
+                    <div className="relative aspect-square w-full transition-transform duration-300 hover:scale-[1.02]">
+                      <Image
+                        src="/m%26a/01.png"
+                        alt="Privacy Protection"
+                        fill
+                        className="object-cover transition-opacity duration-300 hover:opacity-95"
+                      />
+                    </div>
                   </div>
                   <div className="p-8 md:p-12 order-1 md:order-2">
                     <h3 className="mb-3 text-xl font-light">Privacy That Protects</h3>
@@ -163,7 +161,7 @@ export default function MAndAPage() {
 
             {/* Card 3: Text left, Image right */}
             <div className="sticky top-0 z-30">
-              <Card className="overflow-hidden">
+              <Card className="overflow-hidden py-0">
                 <div className="grid md:grid-cols-2 gap-6 items-center">
                   <div className="p-8 md:p-12">
                     <h3 className="mb-3 text-xl font-light">Complete Confidentiality</h3>
@@ -171,14 +169,15 @@ export default function MAndAPage() {
                       Confidence that your work remains completely confidential. Privacy when it matters most. Discretion that is absolute.
                     </p>
                   </div>
-                  <div className="relative aspect-square w-full">
-                    <Image
-                      src="/sphere.png"
-                      alt="Complete Confidentiality"
-                      fill
-                      className="object-contain"
-                      style={{ mixBlendMode: 'screen' }}
-                    />
+                  <div className="p-8 md:p-12">
+                    <div className="relative aspect-square w-full transition-transform duration-300 hover:scale-[1.02]">
+                      <Image
+                        src="/m%26a/03.png"
+                        alt="Complete Confidentiality"
+                        fill
+                        className="object-cover transition-opacity duration-300 hover:opacity-95"
+                      />
+                    </div>
                   </div>
                 </div>
               </Card>
@@ -199,13 +198,12 @@ export default function MAndAPage() {
                 Sanctum is built for firms and teams where privacy and exclusivity are non-negotiable. Invitation-only access. Absolute privacy. Reserved for matters of ultimate importance.
               </p>
             </div>
-            <div className="relative aspect-square w-full rounded-md overflow-hidden">
+            <div className="relative aspect-square w-full rounded-md overflow-hidden transition-transform duration-300 hover:scale-[1.01]">
               <Image
                 src="/images/klupa.png"
                 alt="Exclusivity"
                 fill
-                className="object-cover object-left rounded-md"
-                style={{ mixBlendMode: 'screen' }}
+                className="object-cover object-left rounded-md transition-opacity duration-300 hover:opacity-95"
               />
             </div>
           </div>

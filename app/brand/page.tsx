@@ -19,29 +19,17 @@ export default function BrandGuidePage() {
       <div className="mx-auto max-w-5xl px-6 py-16 print:py-8">
         
         {/* A) Header / Cover */}
-        <header className="mb-16 print:mb-12 print-break-avoid">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-            <div>
-              <h1 className="mb-4 text-5xl tracking-tight text-foreground print:text-4xl print:text-[#0B1F2A]">
-                SANCTUM Brand Guide
-              </h1>
-              <p className="mb-2 text-xl text-muted-foreground print:text-lg print:text-[#0B1F2A]/80">
-                High-end legal identity system
-              </p>
-              <p className="text-sm text-muted-foreground/80 print:text-[#0B1F2A]/60">
-                Version 1.0 • {today}
-              </p>
-            </div>
-            <div className="relative w-full h-64 md:h-80 rounded-lg overflow-hidden bg-muted/30 border border-border print:hidden mt-8">
-              <Image
-                src="/images/logo-mockup.png"
-                alt="SANCTUM Brand Logo"
-                fill
-                className="object-cover"
-                priority
-                unoptimized
-              />
-            </div>
+        <header className="mb-16 pt-40 print:mb-12 print-break-avoid">
+          <div className="text-center">
+            <h1 className="mb-4 text-5xl tracking-tight text-foreground print:text-4xl print:text-[#0B1F2A]">
+              SANCTUM Brand Guide
+            </h1>
+            <p className="mb-2 text-xl text-muted-foreground print:text-lg print:text-[#0B1F2A]/80">
+              High-end legal identity system
+            </p>
+            <p className="text-sm text-muted-foreground/80 print:text-[#0B1F2A]/60">
+              Version 1.0 • {today}
+            </p>
           </div>
         </header>
 
@@ -59,8 +47,14 @@ export default function BrandGuidePage() {
                 <CardTitle className="text-sm">Primary Lockup</CardTitle>
               </CardHeader>
               <CardContent>
-                <div className="flex h-32 items-center justify-center border border-dashed border-border bg-muted/30 print:border-gray-300 print:bg-[#E8E1D6]/20">
-                  <span className="text-sm text-muted-foreground/60 print:text-[#0B1F2A]/40">Logo + Wordmark</span>
+                <div className="relative h-32 w-full border border-dashed border-border bg-muted/30 print:border-gray-300 print:bg-[#E8E1D6]/20">
+                  <Image
+                    src="/logo.png"
+                    alt="SANCTUM Full Logo"
+                    fill
+                    className="object-cover"
+                    unoptimized
+                  />
                 </div>
               </CardContent>
             </Card>
@@ -70,8 +64,14 @@ export default function BrandGuidePage() {
                 <CardTitle className="text-sm">Icon Only</CardTitle>
               </CardHeader>
               <CardContent>
-                <div className="flex h-32 items-center justify-center border border-dashed border-border bg-muted/30 print:border-gray-300 print:bg-[#E8E1D6]/20">
-                  <span className="text-sm text-muted-foreground/60 print:text-[#0B1F2A]/40">Crest Icon</span>
+                <div className="relative h-32 w-full border border-dashed border-border bg-muted/30 print:border-gray-300 print:bg-[#E8E1D6]/20">
+                  <Image
+                    src="/symbol.png"
+                    alt="SANCTUM Symbol"
+                    fill
+                    className="object-cover"
+                    unoptimized
+                  />
                 </div>
               </CardContent>
             </Card>
@@ -81,8 +81,14 @@ export default function BrandGuidePage() {
                 <CardTitle className="text-sm">Wordmark Only</CardTitle>
               </CardHeader>
               <CardContent>
-                <div className="flex h-32 items-center justify-center border border-dashed border-border bg-muted/30 print:border-gray-300 print:bg-[#E8E1D6]/20">
-                  <span className="text-sm text-muted-foreground/60 print:text-[#0B1F2A]/40" style={{ fontFamily: '"Trajan Pro", "Cinzel", "Times New Roman", serif' }}>SANCTUM</span>
+                <div className="relative h-32 w-full border border-dashed border-border bg-muted/30 print:border-gray-300 print:bg-[#E8E1D6]/20">
+                  <Image
+                    src="/logotype.png"
+                    alt="SANCTUM Logotype"
+                    fill
+                    className="object-cover"
+                    unoptimized
+                  />
                 </div>
               </CardContent>
             </Card>
