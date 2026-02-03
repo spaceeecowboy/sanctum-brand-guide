@@ -19,7 +19,7 @@ export default function BrandGuidePage() {
         
         {/* A) Header / Cover */}
         <header className="mb-16 print:mb-12 print-break-avoid">
-          <h1 className="mb-4 text-5xl font-bold tracking-tight text-[#0B1F2A] uppercase print:text-4xl">
+          <h1 className="mb-4 text-5xl tracking-tight text-[#0B1F2A] uppercase print:text-4xl">
             SANCTUM Brand Guide
           </h1>
           <p className="mb-2 text-xl text-[#0B1F2A]/80 print:text-lg">
@@ -34,7 +34,7 @@ export default function BrandGuidePage() {
 
         {/* B) Logo */}
         <section className="mb-16 print:mb-12 print-break-avoid">
-          <h2 className="mb-8 text-3xl font-semibold text-[#0B1F2A] uppercase print:text-2xl">
+          <h2 className="mb-8 text-3xl text-[#0B1F2A] uppercase print:text-2xl">
             Logo
           </h2>
           
@@ -74,14 +74,14 @@ export default function BrandGuidePage() {
           </div>
 
           <div className="mb-6">
-            <h3 className="mb-4 text-lg font-semibold text-[#0B1F2A] uppercase">Clear Space</h3>
+            <h3 className="mb-4 text-lg text-[#0B1F2A] uppercase">Clear Space</h3>
             <p className="text-sm text-[#0B1F2A]/80">
               Clear space = height of the &apos;S&apos; inside the crest
             </p>
           </div>
 
           <div className="mb-6">
-            <h3 className="mb-4 text-lg font-semibold text-[#0B1F2A] uppercase">Minimum Sizes</h3>
+            <h3 className="mb-4 text-lg text-[#0B1F2A] uppercase">Minimum Sizes</h3>
             <div className="grid grid-cols-1 gap-4 md:grid-cols-2 print:grid-cols-2">
               <div>
                 <p className="mb-2 text-sm font-medium text-[#0B1F2A]">Digital</p>
@@ -135,7 +135,7 @@ export default function BrandGuidePage() {
 
         {/* C) Color Palette */}
         <section className="mb-16 print:mb-12 print-break-avoid">
-          <h2 className="mb-8 text-3xl font-semibold text-[#0B1F2A] uppercase print:text-2xl">
+          <h2 className="mb-8 text-3xl text-[#0B1F2A] uppercase print:text-2xl">
             Color Palette
           </h2>
           
@@ -154,7 +154,7 @@ export default function BrandGuidePage() {
                     className="mb-4 h-24 w-full rounded-md border border-[#CBD5E1] print:border-gray-300"
                     style={{ backgroundColor: color.hex }}
                   />
-                  <h3 className="mb-2 text-sm font-semibold text-[#0B1F2A]">{color.name}</h3>
+                  <h3 className="mb-2 text-sm text-[#0B1F2A]">{color.name}</h3>
                   <div className="space-y-1 text-xs text-[#0B1F2A]/70">
                     <p><strong>HEX:</strong> {color.hex}</p>
                     <p><strong>RGB:</strong> {color.rgb}</p>
@@ -170,12 +170,12 @@ export default function BrandGuidePage() {
 
         {/* D) Typography */}
         <section className="mb-16 print:mb-12 print-break-avoid">
-          <h2 className="mb-8 text-3xl font-semibold text-[#0B1F2A] uppercase print:text-2xl">
+          <h2 className="mb-8 text-3xl text-[#0B1F2A] uppercase print:text-2xl">
             Typography
           </h2>
           
           <div className="mb-8">
-            <h3 className="mb-4 text-lg font-semibold text-[#0B1F2A] uppercase">Font Stacks</h3>
+            <h3 className="mb-4 text-lg text-[#0B1F2A] uppercase">Font Stacks</h3>
             <div className="space-y-3 text-sm text-[#0B1F2A]/80">
               <p>
                 <strong>Title:</strong> Trajan Pro (fallback: Cinzel, Times New Roman, serif)
@@ -187,7 +187,7 @@ export default function BrandGuidePage() {
           </div>
 
           <div className="mb-8">
-            <h3 className="mb-4 text-lg font-semibold text-[#0B1F2A] uppercase">Type Hierarchy</h3>
+            <h3 className="mb-4 text-lg text-[#0B1F2A] uppercase">Type Hierarchy</h3>
             <Table>
               <TableHeader>
                 <TableRow>
@@ -217,17 +217,17 @@ export default function BrandGuidePage() {
           </div>
 
           <div>
-            <h3 className="mb-4 text-lg font-semibold text-[#0B1F2A] uppercase">Type Sample</h3>
+            <h3 className="mb-4 text-lg text-[#0B1F2A] uppercase">Type Sample</h3>
             <Card className="print-break-avoid">
               <CardContent className="pt-6">
                 <div className="space-y-4">
-                  <h1 className="text-4xl font-bold text-[#0B1F2A] uppercase" style={{ letterSpacing: "-0.02em" }}>
+                  <h1 className="text-4xl text-[#0B1F2A] uppercase" style={{ letterSpacing: "-0.02em" }}>
                     Heading One
                   </h1>
-                  <h2 className="text-3xl font-semibold text-[#0B1F2A] uppercase" style={{ letterSpacing: "-0.01em" }}>
+                  <h2 className="text-3xl text-[#0B1F2A] uppercase" style={{ letterSpacing: "-0.01em" }}>
                     Heading Two
                   </h2>
-                  <h3 className="text-2xl font-semibold text-[#0B1F2A] uppercase">
+                  <h3 className="text-2xl text-[#0B1F2A] uppercase">
                     Heading Three
                   </h3>
                   <p className="text-base leading-relaxed text-[#0F172A]">
@@ -246,13 +246,13 @@ export default function BrandGuidePage() {
 
         {/* E) Iconography & Motifs */}
         <section className="mb-16 print:mb-12 print-break-avoid">
-          <h2 className="mb-8 text-3xl font-semibold text-[#0B1F2A] uppercase print:text-2xl">
+          <h2 className="mb-8 text-3xl text-[#0B1F2A] uppercase print:text-2xl">
             Iconography & Motifs
           </h2>
           
           <div className="space-y-6">
             <div>
-              <h3 className="mb-3 text-lg font-semibold text-[#0B1F2A] uppercase">Key/Crest Motif</h3>
+              <h3 className="mb-3 text-lg text-[#0B1F2A] uppercase">Key/Crest Motif</h3>
               <ul className="space-y-2 text-sm text-[#0B1F2A]/80">
                 <li>• Direction: Maintain consistent orientation</li>
                 <li>• Stroke weight: 1.5px minimum for digital, 0.5pt for print</li>
@@ -261,7 +261,7 @@ export default function BrandGuidePage() {
             </div>
 
             <div>
-              <h3 className="mb-3 text-lg font-semibold text-[#0B1F2A] uppercase">UI Token</h3>
+              <h3 className="mb-3 text-lg text-[#0B1F2A] uppercase">UI Token</h3>
               <Card className="print-break-avoid">
                 <CardContent className="pt-6">
                   <pre className="overflow-x-auto rounded-md bg-[#0B1F2A] p-4 text-sm text-[#E8E1D6] print:bg-gray-900 print:text-gray-100">
@@ -286,7 +286,7 @@ export default function BrandGuidePage() {
 
         {/* F) Photography / Imagery */}
         <section className="mb-16 print:mb-12 print-break-avoid">
-          <h2 className="mb-8 text-3xl font-semibold text-[#0B1F2A] uppercase print:text-2xl">
+          <h2 className="mb-8 text-3xl text-[#0B1F2A] uppercase print:text-2xl">
             Photography / Imagery
           </h2>
           
@@ -327,12 +327,12 @@ export default function BrandGuidePage() {
 
         {/* G) Voice & Messaging */}
         <section className="mb-16 print:mb-12 print-break-avoid">
-          <h2 className="mb-8 text-3xl font-semibold text-[#0B1F2A] uppercase print:text-2xl">
+          <h2 className="mb-8 text-3xl text-[#0B1F2A] uppercase print:text-2xl">
             Voice & Messaging
           </h2>
           
           <div className="mb-8">
-            <h3 className="mb-4 text-lg font-semibold text-[#0B1F2A] uppercase">Tone Rules</h3>
+            <h3 className="mb-4 text-lg text-[#0B1F2A] uppercase">Tone Rules</h3>
             <div className="grid grid-cols-1 gap-3 md:grid-cols-2 print:grid-cols-2">
               {[
                 "Authoritative yet approachable",
@@ -351,7 +351,7 @@ export default function BrandGuidePage() {
           </div>
 
           <div>
-            <h3 className="mb-4 text-lg font-semibold text-[#0B1F2A] uppercase">Example Phrases</h3>
+            <h3 className="mb-4 text-lg text-[#0B1F2A] uppercase">Example Phrases</h3>
             <Card className="print-break-avoid">
               <CardContent className="pt-6">
                 <div className="space-y-3 text-sm text-[#0B1F2A]/80">
@@ -377,13 +377,13 @@ export default function BrandGuidePage() {
 
         {/* H) Layout & UI Notes */}
         <section className="mb-16 print:mb-12 print-break-avoid">
-          <h2 className="mb-8 text-3xl font-semibold text-[#0B1F2A] uppercase print:text-2xl">
+          <h2 className="mb-8 text-3xl text-[#0B1F2A] uppercase print:text-2xl">
             Layout & UI Notes
           </h2>
           
           <div className="space-y-8">
             <div>
-              <h3 className="mb-4 text-lg font-semibold text-[#0B1F2A] uppercase">Grid System</h3>
+              <h3 className="mb-4 text-lg text-[#0B1F2A] uppercase">Grid System</h3>
               <ul className="space-y-2 text-sm text-[#0B1F2A]/80">
                 <li>• 12-column grid</li>
                 <li>• Max width: 1280px (80rem)</li>
@@ -392,7 +392,7 @@ export default function BrandGuidePage() {
             </div>
 
             <div>
-              <h3 className="mb-4 text-lg font-semibold text-[#0B1F2A] uppercase">Spacing Scale</h3>
+              <h3 className="mb-4 text-lg text-[#0B1F2A] uppercase">Spacing Scale</h3>
               <div className="flex flex-wrap gap-2">
                 {[4, 8, 12, 16, 24, 32, 48, 64].map((size) => (
                   <Badge key={size} variant="outline" className="text-xs">
@@ -403,7 +403,7 @@ export default function BrandGuidePage() {
             </div>
 
             <div>
-              <h3 className="mb-4 text-lg font-semibold text-[#0B1F2A] uppercase">Buttons</h3>
+              <h3 className="mb-4 text-lg text-[#0B1F2A] uppercase">Buttons</h3>
               <div className="flex flex-wrap gap-4">
                 <Button className="bg-[#0B1F2A] text-white hover:bg-[#08161F] print:bg-gray-900 print:text-white">
                   Primary
@@ -415,7 +415,7 @@ export default function BrandGuidePage() {
             </div>
 
             <div>
-              <h3 className="mb-4 text-lg font-semibold text-[#0B1F2A] uppercase">Borders & Shadows</h3>
+              <h3 className="mb-4 text-lg text-[#0B1F2A] uppercase">Borders & Shadows</h3>
               <ul className="space-y-2 text-sm text-[#0B1F2A]/80">
                 <li>• Borders: 1px solid, subtle (#CBD5E1)</li>
                 <li>• Shadows: Minimal, soft elevation (0 1px 3px rgba(0,0,0,0.1))</li>
@@ -424,7 +424,7 @@ export default function BrandGuidePage() {
             </div>
 
             <div>
-              <h3 className="mb-4 text-lg font-semibold text-[#0B1F2A] uppercase">Accessibility</h3>
+              <h3 className="mb-4 text-lg text-[#0B1F2A] uppercase">Accessibility</h3>
               <ul className="space-y-2 text-sm text-[#0B1F2A]/80">
                 <li>• Minimum contrast ratio: 4.5:1 for body text, 3:1 for large text</li>
                 <li>• Focus indicators: Always visible, 2px minimum</li>
