@@ -7,32 +7,18 @@ import { Separator } from "@/components/ui/separator"
 export default function HomePage() {
   return (
     <div className="min-h-screen bg-background text-foreground">
-      {/* Navigation */}
-      <nav className="border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-          <div className="text-xl font-light tracking-wider" style={{ fontFamily: '"Trajan Pro", "Cinzel", "Times New Roman", serif' }}>
-            SANCTUM
-          </div>
-          <div className="flex items-center gap-6">
-            <SecondaryButton>
-              Request Access
-            </SecondaryButton>
-          </div>
-        </div>
-      </nav>
-
       {/* Hero Section */}
-      <section className="relative mx-auto max-w-7xl px-6 py-24 md:py-32 lg:py-40">
+      <section className="relative mx-auto max-w-7xl px-6 pt-32 pb-24 md:pt-40 md:pb-32 lg:pt-48 lg:pb-40">
         <div className="mx-auto max-w-4xl text-center">
-          <h2 className="mb-6 text-3xl font-light tracking-tight md:text-4xl">
+          <h2 className="mb-6 text-4xl font-light tracking-tight md:text-5xl lg:text-6xl">
             Sanctum
           </h2>
-          <p className="mb-8 text-xl leading-relaxed text-muted-foreground">
+          <p className="mx-auto mb-8 max-w-[42rem] text-xl leading-relaxed text-muted-foreground">
             Private intelligence environment for serious legal matters.
           </p>
-          <PrimaryButton size="lg">
+          <SecondaryButton size="lg">
             Request Access
-          </PrimaryButton>
+          </SecondaryButton>
         </div>
         
         {/* Hero Media Container */}
@@ -121,9 +107,9 @@ export default function HomePage() {
           </div>
 
           <div className="flex flex-col items-center gap-6">
-            <PrimaryButton size="lg">
+            <SecondaryButton size="lg">
               Request Access
-            </PrimaryButton>
+            </SecondaryButton>
             <p className="text-sm italic text-muted-foreground">
               Invitation-only. Limited initial availability.
             </p>

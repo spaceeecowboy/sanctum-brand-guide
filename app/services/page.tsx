@@ -1,5 +1,6 @@
 "use client"
 
+import Image from "next/image"
 import { Button, PrimaryButton, SecondaryButton } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Separator } from "@/components/ui/separator"
@@ -8,43 +9,23 @@ import { Badge } from "@/components/ui/badge"
 export default function ServicesPage() {
   return (
     <div className="min-h-screen bg-background text-foreground">
-      {/* Navigation */}
-      <nav className="border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-          <a href="/" className="text-xl font-light tracking-wider" style={{ fontFamily: '"Trajan Pro", "Cinzel", "Times New Roman", serif' }}>
-            SANCTUM
-          </a>
-          <div className="flex items-center gap-6">
-            <a href="/" className="text-sm text-muted-foreground transition-colors hover:text-foreground">
-              Home
-            </a>
-            <a href="/about" className="text-sm text-muted-foreground transition-colors hover:text-foreground">
-              About
-            </a>
-            <PrimaryButton>
-              Contact Us
-            </PrimaryButton>
-          </div>
-        </div>
-      </nav>
-
       {/* Hero Section */}
-      <section className="relative mx-auto max-w-7xl px-6 py-24 md:py-32">
+      <section className="relative mx-auto max-w-7xl px-6 pt-32 pb-24 md:pt-40 md:pb-32">
         <div className="mx-auto max-w-3xl text-center">
-          <Badge variant="outline" className="mb-6 border-[#C9A24A]/30 text-[#C9A24A]">
+          <Badge variant="outline" className="mb-6 text-[#C9A24A]">
             Our Services
           </Badge>
-          <h2 className="mb-6 text-3xl font-light tracking-tight md:text-4xl">
+          <h2 className="mb-6 text-4xl font-light tracking-tight md:text-5xl lg:text-6xl">
             Comprehensive Legal
             <br />
             <span className="text-[#C9A24A]">Solutions</span>
           </h2>
-          <p className="mx-auto mb-8 max-w-2xl text-xl leading-relaxed text-muted-foreground">
+          <p className="mx-auto mb-8 max-w-[42rem] text-xl leading-relaxed text-muted-foreground">
             From corporate strategy to complex litigation, we provide authoritative counsel across all areas of legal practice.
           </p>
-          <PrimaryButton size="lg">
+          <SecondaryButton size="lg">
             Schedule Consultation
-          </PrimaryButton>
+          </SecondaryButton>
         </div>
         
         {/* Hero Media Container */}
@@ -235,7 +216,7 @@ export default function ServicesPage() {
 
       {/* CTA Section */}
       <section className="mx-auto max-w-7xl px-6 py-16 md:py-24">
-        <Card className="border-[#C9A24A]/30 bg-gradient-to-br from-card to-card/50">
+        <Card className="bg-gradient-to-br from-card to-card/50">
           <CardContent className="px-6 py-12 text-center md:px-12 md:py-16">
             <h2 className="mb-4 text-3xl font-light tracking-tight md:text-4xl">
               Ready to Discuss Your Needs?
@@ -244,9 +225,9 @@ export default function ServicesPage() {
               Schedule a consultation to learn how our expertise can serve your specific legal requirements.
             </p>
             <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
-              <PrimaryButton size="lg">
+              <SecondaryButton size="lg">
                 Schedule Consultation
-              </PrimaryButton>
+              </SecondaryButton>
               <SecondaryButton size="lg">
                 Contact Our Team
               </SecondaryButton>

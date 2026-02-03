@@ -8,30 +8,10 @@ import { Badge } from "@/components/ui/badge"
 export default function AboutPage() {
   return (
     <div className="min-h-screen bg-background text-foreground">
-      {/* Navigation */}
-      <nav className="border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-          <a href="/" className="text-xl font-light tracking-wider" style={{ fontFamily: '"Trajan Pro", "Cinzel", "Times New Roman", serif' }}>
-            SANCTUM
-          </a>
-          <div className="flex items-center gap-6">
-            <a href="/" className="text-sm text-muted-foreground transition-colors hover:text-foreground">
-              Home
-            </a>
-            <a href="/services" className="text-sm text-muted-foreground transition-colors hover:text-foreground">
-              Services
-            </a>
-            <PrimaryButton>
-              Contact Us
-            </PrimaryButton>
-          </div>
-        </div>
-      </nav>
-
       {/* Hero Section */}
-      <section className="relative mx-auto max-w-7xl px-6 py-24 md:py-32">
+      <section className="relative mx-auto max-w-7xl px-6 pt-32 pb-24 md:pt-40 md:pb-32">
         <div className="mx-auto max-w-3xl text-center">
-          <Badge variant="outline" className="mb-6 border-[#C9A24A]/30 text-[#C9A24A]">
+          <Badge variant="outline" className="mb-6 text-[#C9A24A]">
             About Sanctum
           </Badge>
           <h1 className="mb-6 text-5xl font-light tracking-tight md:text-6xl lg:text-7xl">
@@ -39,12 +19,12 @@ export default function AboutPage() {
             <br />
             <span className="text-[#C9A24A]">Innovation</span>
           </h1>
-          <p className="mx-auto mb-8 max-w-2xl text-lg leading-relaxed text-muted-foreground md:text-xl">
+          <p className="mx-auto mb-8 max-w-[42rem] text-lg leading-relaxed text-muted-foreground md:text-xl">
             For over three decades, Sanctum has been the trusted choice for clients who demand excellence, integrity, and results.
           </p>
-          <PrimaryButton size="lg">
+          <SecondaryButton size="lg">
             Contact Us
-          </PrimaryButton>
+          </SecondaryButton>
         </div>
         
         {/* Hero Media Container */}
@@ -307,9 +287,9 @@ export default function AboutPage() {
                     placeholder="Tell us about your legal needs..."
                   />
                 </div>
-                <PrimaryButton type="submit" className="w-full">
+                <SecondaryButton type="submit" className="w-full">
                   Send Message
-                </PrimaryButton>
+                </SecondaryButton>
               </form>
             </CardContent>
           </Card>

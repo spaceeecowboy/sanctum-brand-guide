@@ -10,46 +10,30 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion"
+import { ReadyToBegin } from "@/components/ready-to-begin"
 
 export default function WhiteCollarPage() {
   return (
     <div className="min-h-screen bg-background text-foreground">
-      {/* Navigation */}
-      <nav className="border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-          <a href="/" className="text-xl font-light tracking-wider" style={{ fontFamily: '"Trajan Pro", "Cinzel", "Times New Roman", serif' }}>
-            SANCTUM
-          </a>
-          <div className="flex items-center gap-6">
-            <SecondaryButton>
-              Request Access
-            </SecondaryButton>
-          </div>
-        </div>
-      </nav>
-
       {/* Hero Section */}
-      <section className="relative mx-auto max-w-7xl px-6 py-24 md:py-32 lg:py-40">
+      <section className="relative mx-auto max-w-7xl px-6 pt-32 pb-24 md:pt-40 md:pb-32 lg:pt-48 lg:pb-40">
         <div className="mx-auto max-w-4xl text-center">
-          <h2 className="mb-6 text-3xl font-light tracking-tight md:text-4xl">
-            Control before exposure<br />becomes public.
+          <h2 className="mb-6 text-4xl font-light tracking-tight md:text-5xl lg:text-6xl">
+            Trust when it matters most.
           </h2>
-          <p className="mb-8 text-xl leading-relaxed text-muted-foreground">
-            Sanctum supports defense teams navigating investigations, regulatory scrutiny, and reputational risk—where timing, language, and anticipation matter more than volume.
+          <p className="mx-auto mb-8 max-w-[42rem] text-xl leading-relaxed text-muted-foreground">
+            Sanctum exists for defense teams navigating investigations, regulatory scrutiny, and reputational risk. When trust, privacy, and discretion are not negotiable.
           </p>
-          <p className="mb-8 text-lg leading-relaxed text-muted-foreground">
-            It is designed to help you stay composed when the margin for error is thin.
-          </p>
-          <PrimaryButton size="lg">
+          <SecondaryButton size="lg">
             Request Access
-          </PrimaryButton>
+          </SecondaryButton>
         </div>
         
         {/* Hero Media Container */}
         <div className="mx-auto mt-16 max-w-6xl">
-          <div className="relative aspect-video w-full overflow-hidden rounded-lg border border-border bg-muted/30">
+          <div className="relative aspect-video w-full overflow-hidden rounded-lg">
             <Image
-              src="/sphere.gif"
+              src="/sphere.png"
               alt="Sanctum Sphere"
               fill
               className="object-contain"
@@ -71,75 +55,131 @@ export default function WhiteCollarPage() {
           
           <div className="grid gap-8 md:grid-cols-3">
             <div className="text-center">
-              <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full border border-[#C9A24A]/30 mx-auto">
-                <span className="text-2xl font-light text-[#C9A24A]" style={{ fontFamily: '"Trajan Pro", "Cinzel", "Times New Roman", serif' }}>
-                  1
-                </span>
+              <div className="mb-4 mx-auto w-64 aspect-square relative">
+                <Image
+                  src="/litigation/01.png"
+                  alt="Request Access"
+                  fill
+                  className="object-contain"
+                  style={{ mixBlendMode: 'screen' }}
+                />
               </div>
               <h3 className="mb-3 text-xl font-light">Request Access</h3>
               <p className="text-muted-foreground">
-                Submit your request for access to Sanctum's private intelligence environment.
+                Submit your request for invitation to Sanctum's trusted circle.
               </p>
             </div>
 
             <div className="text-center">
-              <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full border border-[#C9A24A]/30 mx-auto">
-                <span className="text-2xl font-light text-[#C9A24A]" style={{ fontFamily: '"Trajan Pro", "Cinzel", "Times New Roman", serif' }}>
-                  2
-                </span>
+              <div className="mb-4 mx-auto w-64 aspect-square relative">
+                <Image
+                  src="/litigation/02.png"
+                  alt="Verification"
+                  fill
+                  className="object-contain"
+                  style={{ mixBlendMode: 'screen' }}
+                />
               </div>
               <h3 className="mb-3 text-xl font-light">Verification</h3>
               <p className="text-muted-foreground">
-                Our team verifies your credentials and matter requirements.
+                We verify your trustworthiness and the sensitivity of the matter you're handling.
               </p>
             </div>
 
             <div className="text-center">
-              <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full border border-[#C9A24A]/30 mx-auto">
-                <span className="text-2xl font-light text-[#C9A24A]" style={{ fontFamily: '"Trajan Pro", "Cinzel", "Times New Roman", serif' }}>
-                  3
-                </span>
+              <div className="mb-4 mx-auto w-64 aspect-square relative">
+                <Image
+                  src="/litigation/03.png"
+                  alt="Access Granted"
+                  fill
+                  className="object-contain"
+                  style={{ mixBlendMode: 'screen' }}
+                />
               </div>
               <h3 className="mb-3 text-xl font-light">Access Granted</h3>
               <p className="text-muted-foreground">
-                Gain access to strategic intelligence tools designed for white-collar defense.
+                Join a trusted circle where privacy and discretion are absolute, and your work remains completely confidential.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* What Sanctum Provides */}
-      <section className="mx-auto max-w-7xl px-6 py-16 md:py-24">
-        <div className="mx-auto max-w-4xl">
-          <h2 className="mb-8 text-3xl font-light tracking-tight md:text-4xl">
-            What Sanctum Provides
-          </h2>
-          
-          <div className="mb-8 space-y-4 text-base leading-relaxed text-muted-foreground md:text-lg">
-            <ul className="space-y-3">
-              <li className="flex items-start gap-3">
-                <span className="mt-1 text-[#C9A24A]">•</span>
-                <span>Calm, structured strategic clarity</span>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="mt-1 text-[#C9A24A]">•</span>
-                <span>Early insight into adversarial framing</span>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="mt-1 text-[#C9A24A]">•</span>
-                <span>Confidence in positioning before narratives harden</span>
-              </li>
-            </ul>
+      {/* What Sanctum Means */}
+      <section className="relative mx-auto max-w-7xl px-6 py-16 md:py-24">
+        <div className="mx-auto max-w-6xl">
+          <div className="mb-12 text-center">
+            <h2 className="mb-4 text-3xl font-light tracking-tight md:text-4xl">
+              What Sanctum Means
+            </h2>
           </div>
+          
+          <div className="relative">
+            {/* Card 1: Text left, Image right */}
+            <div className="sticky top-0 z-10 mb-8">
+              <Card className="overflow-hidden">
+                <div className="grid md:grid-cols-2 gap-6 items-center">
+                  <div className="p-8 md:p-12">
+                    <h3 className="text-xl font-light leading-relaxed text-foreground">
+                      Absolute trust in moments of vulnerability
+                    </h3>
+                  </div>
+                  <div className="relative aspect-square w-full">
+                    <Image
+                      src="/sphere.png"
+                      alt="Absolute trust"
+                      fill
+                      className="object-contain"
+                      style={{ mixBlendMode: 'screen' }}
+                    />
+                  </div>
+                </div>
+              </Card>
+            </div>
 
-          <div className="mt-12 space-y-2">
-            <p className="text-lg font-light text-foreground md:text-xl">
-              This is not automation.
-            </p>
-            <p className="text-lg font-light text-[#C9A24A] md:text-xl">
-              It is restraint, precision, and foresight.
-            </p>
+            {/* Card 2: Image left, Text right */}
+            <div className="sticky top-0 z-20 mb-8">
+              <Card className="overflow-hidden">
+                <div className="grid md:grid-cols-2 gap-6 items-center">
+                  <div className="relative aspect-square w-full order-2 md:order-1">
+                    <Image
+                      src="/sphere.png"
+                      alt="Privacy that is absolute"
+                      fill
+                      className="object-contain"
+                      style={{ mixBlendMode: 'screen' }}
+                    />
+                  </div>
+                  <div className="p-8 md:p-12 order-1 md:order-2">
+                    <h3 className="text-xl font-light leading-relaxed text-foreground">
+                      Privacy that is absolute, not conditional
+                    </h3>
+                  </div>
+                </div>
+              </Card>
+            </div>
+
+            {/* Card 3: Text left, Image right */}
+            <div className="sticky top-0 z-30">
+              <Card className="overflow-hidden">
+                <div className="grid md:grid-cols-2 gap-6 items-center">
+                  <div className="p-8 md:p-12">
+                    <h3 className="text-xl font-light leading-relaxed text-foreground">
+                      Confidence that your work remains completely confidential
+                    </h3>
+                  </div>
+                  <div className="relative aspect-square w-full">
+                    <Image
+                      src="/sphere.png"
+                      alt="Complete confidentiality"
+                      fill
+                      className="object-contain"
+                      style={{ mixBlendMode: 'screen' }}
+                    />
+                  </div>
+                </div>
+              </Card>
+            </div>
           </div>
         </div>
       </section>
@@ -147,24 +187,26 @@ export default function WhiteCollarPage() {
       <Separator className="my-16" />
 
       {/* Built for Discretion */}
-      <section className="mx-auto max-w-7xl px-6 py-16 md:py-24">
-        <div className="mx-auto max-w-4xl">
-          <h2 className="mb-8 text-3xl font-light tracking-tight md:text-4xl">
-            Built for Discretion
-          </h2>
-          
-          <div className="space-y-6 text-base leading-relaxed text-muted-foreground md:text-lg">
-            <p>
-              Sanctum is designed for sensitive environments.
-            </p>
-            <div className="space-y-2">
-              <p className="block">Minimal footprint.</p>
-              <p className="block">Controlled inputs.</p>
-              <p className="block">Your data remains yours.</p>
+      <section className="mx-auto max-w-7xl px-6 py-8 md:py-12">
+        <div className="mx-auto max-w-6xl">
+          <div className="grid gap-8 md:grid-cols-2 md:gap-12 items-center">
+            <div className="text-left">
+              <h2 className="mb-6 text-3xl font-light tracking-tight md:text-4xl">
+                Privacy as Foundation
+              </h2>
+              <p className="text-lg leading-relaxed text-muted-foreground">
+                Sanctum is built for the most sensitive moments—when trust and privacy are not negotiable. Absolute discretion. Complete privacy. Your work remains yours, always. Privacy is not a feature. It is the foundation of everything we do.
+              </p>
             </div>
-            <p className="text-foreground font-light">
-              Always.
-            </p>
+            <div className="relative aspect-square w-full rounded-md overflow-hidden">
+              <Image
+                src="/images/klupa.png"
+                alt="Privacy as Foundation"
+                fill
+                className="object-cover object-left rounded-md"
+                style={{ mixBlendMode: 'screen' }}
+              />
+            </div>
           </div>
         </div>
       </section>
@@ -181,17 +223,17 @@ export default function WhiteCollarPage() {
           <div className="grid gap-6 md:grid-cols-3">
             {[
               {
-                quote: "Sanctum's strategic clarity helped us navigate complex investigations. The early insight into adversarial framing was invaluable.",
+                quote: "The trust and privacy Sanctum provides gave us the confidence to handle our most sensitive investigations. Knowing our work remains completely confidential is essential.",
                 author: "Michael Thompson",
                 role: "Partner, White-Collar Defense",
               },
               {
-                quote: "The discretion and privacy Sanctum provides is exactly what we need for sensitive matters. No compromise on defense integrity.",
+                quote: "Sanctum understands the importance of discretion. The absolute privacy they guarantee is exactly what we need for matters where careers and liberty are at stake.",
                 author: "Jennifer Walsh",
                 role: "Senior Counsel, Regulatory Defense",
               },
               {
-                quote: "The confidence in positioning before narratives harden changed our defense strategy. Sanctum delivers restraint, precision, and foresight.",
+                quote: "The trust Sanctum demonstrates in handling sensitive defense work is unmatched. Privacy and discretion are not negotiable, and Sanctum delivers both absolutely.",
                 author: "David Park",
                 role: "Managing Partner, Criminal Defense",
               },
@@ -217,7 +259,7 @@ export default function WhiteCollarPage() {
         <div className="mx-auto max-w-3xl">
           <div className="mb-12 text-center">
             <h2 className="mb-4 text-3xl font-light tracking-tight md:text-4xl">
-              Frequently Asked Questions
+              Questions About Defense Access
             </h2>
           </div>
 
@@ -225,26 +267,26 @@ export default function WhiteCollarPage() {
             {[
               {
                 question: "Is my data secure?",
-                answer: "Privacy is essential to Sanctum. All data is encrypted, access is strictly controlled, and we operate under the highest security standards. Your defense work remains completely confidential.",
+                answer: "Privacy is the foundation of Sanctum, not a feature. Your defense work is protected by absolute discretion and the highest standards of security. We are trusted with matters where careers, liberty, and legacy are at stake, and that trust is absolute.",
               },
               {
                 question: "How quickly can I get access?",
-                answer: "Access is granted after verification of credentials and matter requirements. The process typically takes 24-48 hours for qualified defense counsel.",
+                answer: "Access is by invitation only, granted after we verify your trustworthiness and the sensitivity of the matter. The process typically takes 24-48 hours for qualified defense counsel who meet our standards of trust.",
               },
               {
                 question: "What types of matters qualify?",
-                answer: "Sanctum is designed for white-collar defense matters where outcomes significantly impact careers, liberty, or legacy. We evaluate each request individually.",
+                answer: "Sanctum exists for white-collar defense matters where outcomes significantly impact careers, liberty, or legacy. We evaluate each request based on the gravity and sensitivity of the matter.",
               },
               {
                 question: "Is there a cost?",
-                answer: "Access to Sanctum is by invitation only. Pricing and terms are discussed during the verification process based on your specific defense needs.",
+                answer: "Access to Sanctum is by invitation only, reserved for those handling matters of ultimate importance. Terms are discussed during the verification process, based on trust and the gravity of your work.",
               },
               {
                 question: "Can I use Sanctum for multiple clients?",
-                answer: "Yes, once granted access, you can use Sanctum for qualifying white-collar defense matters. Each matter is handled with the same level of privacy and discretion.",
+                answer: "Yes, once granted access, you join a trusted circle where privacy and discretion are absolute. Each matter is handled with the same unwavering commitment to trust, privacy, and confidentiality.",
               },
             ].map((faq, index) => (
-              <AccordionItem key={index} value={`item-${index}`} className="border-[#C9A24A]/20">
+              <AccordionItem key={index} value={`item-${index}`}>
                 <AccordionTrigger className="text-lg font-light text-left">
                   {faq.question}
                 </AccordionTrigger>
@@ -260,28 +302,10 @@ export default function WhiteCollarPage() {
       <Separator className="my-16" />
 
       {/* Access Section */}
-      <section className="mx-auto max-w-7xl px-6 py-16 md:py-24">
-        <div className="mx-auto max-w-4xl">
-          <h2 className="mb-8 text-3xl font-light tracking-tight md:text-4xl">
-            Access
-          </h2>
-          
-          <div className="mb-12 space-y-6 text-base leading-relaxed text-muted-foreground md:text-lg">
-            <p>
-              Sanctum is not publicly available.
-            </p>
-          </div>
-
-          <div className="flex flex-col items-start gap-6">
-            <PrimaryButton size="lg">
-              Request Access
-            </PrimaryButton>
-            <p className="text-sm italic text-muted-foreground">
-              Access is curated to ensure discretion and focus.
-            </p>
-          </div>
-        </div>
-      </section>
+      <ReadyToBegin
+        description="Trusted circle for white-collar defense matters where trust, privacy, and discretion are not negotiable."
+        footerText="Trusted access. Absolute privacy. Complete discretion."
+      />
 
       {/* Footer */}
       <footer className="border-t border-border bg-background/50">
@@ -291,7 +315,7 @@ export default function WhiteCollarPage() {
               SANCTUM
             </div>
             <p className="text-sm text-muted-foreground">
-              Private intelligence environment for white-collar defense.
+              Trust and privacy when it matters most.
             </p>
             <Separator className="my-4 w-24" />
             <p className="text-xs text-muted-foreground/60">

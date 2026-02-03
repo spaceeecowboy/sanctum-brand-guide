@@ -32,20 +32,15 @@ export default function BrandGuidePage() {
                 Version 1.0 • {today}
               </p>
             </div>
-            <div className="relative w-full h-64 md:h-80 rounded-lg overflow-hidden bg-muted/30 border border-border print:hidden">
-              {/* Image placeholder - replace with actual image */}
-              <div className="absolute inset-0 flex items-center justify-center">
-                <span className="text-muted-foreground/40 text-sm">Image Placeholder</span>
-              </div>
-              {/* Uncomment and update when you have an image:
+            <div className="relative w-full h-64 md:h-80 rounded-lg overflow-hidden bg-muted/30 border border-border print:hidden mt-8">
               <Image
-                src="/path-to-your-image.jpg"
-                alt="SANCTUM Brand"
+                src="/images/logo-mockup.png"
+                alt="SANCTUM Brand Logo"
                 fill
                 className="object-cover"
                 priority
+                unoptimized
               />
-              */}
             </div>
           </div>
         </header>
@@ -64,7 +59,7 @@ export default function BrandGuidePage() {
                 <CardTitle className="text-sm">Primary Lockup</CardTitle>
               </CardHeader>
               <CardContent>
-                <div className="flex h-32 items-center justify-center border-2 border-dashed border-border bg-muted/30 print:border-gray-300 print:bg-[#E8E1D6]/20">
+                <div className="flex h-32 items-center justify-center border border-dashed border-border bg-muted/30 print:border-gray-300 print:bg-[#E8E1D6]/20">
                   <span className="text-sm text-muted-foreground/60 print:text-[#0B1F2A]/40">Logo + Wordmark</span>
                 </div>
               </CardContent>
@@ -75,7 +70,7 @@ export default function BrandGuidePage() {
                 <CardTitle className="text-sm">Icon Only</CardTitle>
               </CardHeader>
               <CardContent>
-                <div className="flex h-32 items-center justify-center border-2 border-dashed border-border bg-muted/30 print:border-gray-300 print:bg-[#E8E1D6]/20">
+                <div className="flex h-32 items-center justify-center border border-dashed border-border bg-muted/30 print:border-gray-300 print:bg-[#E8E1D6]/20">
                   <span className="text-sm text-muted-foreground/60 print:text-[#0B1F2A]/40">Crest Icon</span>
                 </div>
               </CardContent>
@@ -86,7 +81,7 @@ export default function BrandGuidePage() {
                 <CardTitle className="text-sm">Wordmark Only</CardTitle>
               </CardHeader>
               <CardContent>
-                <div className="flex h-32 items-center justify-center border-2 border-dashed border-border bg-muted/30 print:border-gray-300 print:bg-[#E8E1D6]/20">
+                <div className="flex h-32 items-center justify-center border border-dashed border-border bg-muted/30 print:border-gray-300 print:bg-[#E8E1D6]/20">
                   <span className="text-sm text-muted-foreground/60 print:text-[#0B1F2A]/40" style={{ fontFamily: '"Trajan Pro", "Cinzel", "Times New Roman", serif' }}>SANCTUM</span>
                 </div>
               </CardContent>
@@ -127,24 +122,24 @@ export default function BrandGuidePage() {
               </CardHeader>
               <CardContent>
                 <ul className="space-y-2 text-sm text-muted-foreground print:text-[#0B1F2A]/80">
-                  <li>✓ Maintain clear space</li>
-                  <li>✓ Use approved color combinations</li>
-                  <li>✓ Scale proportionally</li>
-                  <li>✓ Use on approved backgrounds</li>
+                  <li><span className="text-green-500 print:text-green-700">✓</span> Maintain clear space</li>
+                  <li><span className="text-green-500 print:text-green-700">✓</span> Use approved color combinations</li>
+                  <li><span className="text-green-500 print:text-green-700">✓</span> Scale proportionally</li>
+                  <li><span className="text-green-500 print:text-green-700">✓</span> Use on approved backgrounds</li>
                 </ul>
               </CardContent>
             </Card>
             
             <Card className="print-break-avoid">
               <CardHeader>
-                <CardTitle className="text-sm text-destructive print:text-red-700">Don&apos;t</CardTitle>
+                <CardTitle className="text-sm text-red-500 print:text-red-600">Don&apos;t</CardTitle>
               </CardHeader>
               <CardContent>
                 <ul className="space-y-2 text-sm text-muted-foreground print:text-[#0B1F2A]/80">
-                  <li>✗ Rotate or distort</li>
-                  <li>✗ Add effects or shadows</li>
-                  <li>✗ Use unapproved colors</li>
-                  <li>✗ Place on busy backgrounds</li>
+                  <li><span className="text-red-500 print:text-red-600">✗</span> Rotate or distort</li>
+                  <li><span className="text-red-500 print:text-red-600">✗</span> Add effects or shadows</li>
+                  <li><span className="text-red-500 print:text-red-600">✗</span> Use unapproved colors</li>
+                  <li><span className="text-red-500 print:text-red-600">✗</span> Place on busy backgrounds</li>
                 </ul>
               </CardContent>
             </Card>
@@ -321,26 +316,26 @@ export default function BrandGuidePage() {
               </CardHeader>
               <CardContent>
                 <ul className="space-y-2 text-sm text-muted-foreground print:text-[#0B1F2A]/80">
-                  <li>✓ Architectural details</li>
-                  <li>✓ Abstract textures</li>
-                  <li>✓ Natural light, minimal compositions</li>
-                  <li>✓ Professional environments</li>
-                  <li>✓ Timeless, elegant settings</li>
+                  <li><span className="text-green-500 print:text-green-700">✓</span> Architectural details</li>
+                  <li><span className="text-green-500 print:text-green-700">✓</span> Abstract textures</li>
+                  <li><span className="text-green-500 print:text-green-700">✓</span> Natural light, minimal compositions</li>
+                  <li><span className="text-green-500 print:text-green-700">✓</span> Professional environments</li>
+                  <li><span className="text-green-500 print:text-green-700">✓</span> Timeless, elegant settings</li>
                 </ul>
               </CardContent>
             </Card>
             
             <Card className="print-break-avoid">
               <CardHeader>
-                <CardTitle className="text-sm text-destructive print:text-red-700">Avoid</CardTitle>
+                <CardTitle className="text-sm text-red-500 print:text-red-600">Avoid</CardTitle>
               </CardHeader>
               <CardContent>
                 <ul className="space-y-2 text-sm text-muted-foreground print:text-[#0B1F2A]/80">
-                  <li>✗ Gavels and legal clichés</li>
-                  <li>✗ Handshake stock photos</li>
-                  <li>✗ Overly staged corporate imagery</li>
-                  <li>✗ Bright, saturated colors</li>
-                  <li>✗ Generic business stock</li>
+                  <li><span className="text-red-500 print:text-red-600">✗</span> Gavels and legal clichés</li>
+                  <li><span className="text-red-500 print:text-red-600">✗</span> Handshake stock photos</li>
+                  <li><span className="text-red-500 print:text-red-600">✗</span> Overly staged corporate imagery</li>
+                  <li><span className="text-red-500 print:text-red-600">✗</span> Bright, saturated colors</li>
+                  <li><span className="text-red-500 print:text-red-600">✗</span> Generic business stock</li>
                 </ul>
               </CardContent>
             </Card>
