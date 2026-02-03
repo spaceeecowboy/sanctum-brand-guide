@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Trajan Pro font - if you have the font files, add @font-face here */
+/* For now, using system-installed Trajan Pro with Cinzel as fallback */
+
+:root {
+  /* Sanctum Brand Colors */
+  --sanctum-navy: #0B1F2A;
+  --midnight-navy: #08161F;
+  --antique-gold: #C9A24A;
+  --parchment: #E8E1D6;
+  --ink: #0F172A;
+  --mist: #CBD5E1;
+
+  /* shadcn/ui color variables */
+  --background: 0 0% 100%;
+  --foreground: 222.2 84% 4.9%;
+  --card: 0 0% 100%;
+  --card-foreground: 222.2 84% 4.9%;
+  --primary: 222.2 47.4% 11.2%;
+  --primary-foreground: 210 40% 98%;
+  --secondary: 210 40% 96.1%;
+  --secondary-foreground: 222.2 47.4% 11.2%;
+  --muted: 210 40% 96.1%;
+  --muted-foreground: 215.4 16.3% 46.9%;
+  --accent: 210 40% 96.1%;
+  --accent-foreground: 222.2 47.4% 11.2%;
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 214.3 31.8% 91.4%;
+  --input: 214.3 31.8% 91.4%;
+  --ring: 222.2 84% 4.9%;
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Trajan Pro", "Cinzel", "Times New Roman", serif !important;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+}
+
+/* Print Styles */
+@media print {
+  * {
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+  
+  body {
+    background: white !important;
+    color: #0F172A !important;
+  }
+  
+  .print-break-avoid {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+  
+  .print-page-break {
+    page-break-before: always;
+  }
+  
+  @page {
+    margin: 1in;
+  }
+}
