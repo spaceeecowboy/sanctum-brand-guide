@@ -286,17 +286,14 @@ export default function LitigationPage() {
               {
                 quote: "The trust and privacy Sanctum provides gave us the confidence to handle our most critical litigation. Knowing our work remains completely private and secure is invaluable.",
                 author: "Sarah Mitchell",
-                role: "Partner, Corporate Litigation",
               },
               {
                 quote: "Sanctum understands the importance of what we do. The discretion and trust they demonstrate makes them essential for our bet-the-company matters.",
                 author: "Robert Chen",
-                role: "Senior Counsel, Securities",
               },
               {
                 quote: "Privacy and trust when it matters most. Sanctum operates with the discretion and gravity that matches the importance of our work.",
                 author: "Emily Rodriguez",
-                role: "Managing Partner, Complex Litigation",
               },
             ].map((testimonial, index) => (
               <Card key={index}>
@@ -304,10 +301,7 @@ export default function LitigationPage() {
                   <p className="mb-6 italic leading-relaxed text-muted-foreground">
                     &ldquo;{testimonial.quote}&rdquo;
                   </p>
-                  <div>
-                    <p className="font-medium text-foreground">{testimonial.author}</p>
-                    <p className="text-sm text-muted-foreground">{testimonial.role}</p>
-                  </div>
+                  <p className="font-medium text-foreground">{testimonial.author}</p>
                 </CardContent>
               </Card>
             ))}

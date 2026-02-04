@@ -224,17 +224,14 @@ export default function MAndAPage() {
               {
                 quote: "The privacy Sanctum provides gave us complete confidence in handling our most sensitive transactions. Knowing our work remains absolutely confidential is invaluable.",
                 author: "Patricia Martinez",
-                role: "Partner, M&A Transactions",
               },
               {
                 quote: "Sanctum understands the importance of discretion in reputation-defining deals. The absolute privacy they guarantee is exactly what we need for transactions where reputation is the asset.",
                 author: "Thomas Anderson",
-                role: "Senior Counsel, Corporate Transactions",
               },
               {
                 quote: "The discretion Sanctum demonstrates in handling our most important transactions is unmatched. Privacy and discretion are not negotiable, and Sanctum delivers both absolutely.",
                 author: "Lisa Chang",
-                role: "Managing Partner, Strategic Transactions",
               },
             ].map((testimonial, index) => (
               <Card key={index}>
@@ -242,10 +239,7 @@ export default function MAndAPage() {
                   <p className="mb-6 italic leading-relaxed text-muted-foreground">
                     &ldquo;{testimonial.quote}&rdquo;
                   </p>
-                  <div>
-                    <p className="font-medium text-foreground">{testimonial.author}</p>
-                    <p className="text-sm text-muted-foreground">{testimonial.role}</p>
-                  </div>
+                  <p className="font-medium text-foreground">{testimonial.author}</p>
                 </CardContent>
               </Card>
             ))}

@@ -223,17 +223,14 @@ export default function WhiteCollarPage() {
               {
                 quote: "The trust and privacy Sanctum provides gave us the confidence to handle our most sensitive investigations. Knowing our work remains completely confidential is essential.",
                 author: "Michael Thompson",
-                role: "Partner, White-Collar Defense",
               },
               {
                 quote: "Sanctum understands the importance of discretion. The absolute privacy they guarantee is exactly what we need for matters where careers and liberty are at stake.",
                 author: "Jennifer Walsh",
-                role: "Senior Counsel, Regulatory Defense",
               },
               {
                 quote: "The trust Sanctum demonstrates in handling sensitive defense work is unmatched. Privacy and discretion are not negotiable, and Sanctum delivers both absolutely.",
                 author: "David Park",
-                role: "Managing Partner, Criminal Defense",
               },
             ].map((testimonial, index) => (
               <Card key={index}>
@@ -241,10 +238,7 @@ export default function WhiteCollarPage() {
                   <p className="mb-6 italic leading-relaxed text-muted-foreground">
                     &ldquo;{testimonial.quote}&rdquo;
                   </p>
-                  <div>
-                    <p className="font-medium text-foreground">{testimonial.author}</p>
-                    <p className="text-sm text-muted-foreground">{testimonial.role}</p>
-                  </div>
+                  <p className="font-medium text-foreground">{testimonial.author}</p>
                 </CardContent>
               </Card>
             ))}
